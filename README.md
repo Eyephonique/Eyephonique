@@ -1,4 +1,4 @@
-# Hi, I'm Menasse — Founder of EYEDIA
+# Hi, I'm Menasse — Founder of EYEDIA, DJ and Music Lover
 
 I'm a solo founder, web engineer, and AI systems builder based in **Cologne, Germany**. Through **[EYEDIA](https://eyedia.de)** and its engineering arm **EYEDIA Labs**, I build practical AI platforms, modern web applications, and open-source infrastructure with a strong focus on **privacy, security, and GDPR compliance**.
 
