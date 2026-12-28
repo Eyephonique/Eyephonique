@@ -31,6 +31,7 @@ I'm a solo founder, web engineer, and AI systems builder based in **Cologne, Ger
 * **Website:** [eyedia.de](https://eyedia.de)
 * **MCP Registry:** [eyedia.de/mcp-registry](https://eyedia.de/mcp-registry)
 * **GitHub Organization:** [@EYEDIA-Labs](https://github.com/EYEDIA-Labs)
+* **LinkedIn:** [linkedin.com/in/menasse-gebregzi-8a42aa4a](https://www.linkedin.com/in/menasse-gebregzi-8a42aa4a/) 
 
 ---
 
