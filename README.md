@@ -19,7 +19,7 @@ I'm a solo founder, web engineer, and AI systems builder based in **Cologne, Ger
 | Domain | Technologies & Concepts |
 | :--- | :--- |
 | **AI & Agents** | Model Context Protocol (MCP), Agent-to-Agent (A2A), Hybrid-RAG, AWS Bedrock, GEO / AEO |
-| **Web & Backend** | Next.js, TypeScript, Python, PostgreSQL |
+| **Web & Backend** | Next.js, TypeScript, React, Python, Node.js, PostgreSQL |
 | **Infrastructure** | Docker Compose, Hetzner VPS & S3, Caddy, Cloudflare |
 | **Observability** | Grafana, Loki, Alloy, Uptime Kuma, W3C Trace Context |
 | **Security & Privacy** | Credential Isolation, Container Hardening, GDPR (DSGVO) by Design |
