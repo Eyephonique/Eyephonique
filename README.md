@@ -1,4 +1,4 @@
-# Hi, I'm Menasse — Founder of EYEDIA 👋
+# Hi, I'm Menasse — Founder of EYEDIA
 
 I'm a solo founder, web engineer, and AI systems builder based in **Cologne, Germany**. Through **[EYEDIA](https://eyedia.de)** and its engineering arm **EYEDIA Labs**, I build practical AI platforms, modern web applications, and open-source infrastructure with a strong focus on **privacy, security, and GDPR compliance**.
 
@@ -19,7 +19,7 @@ I'm a solo founder, web engineer, and AI systems builder based in **Cologne, Ger
 | Domain | Technologies & Concepts |
 | :--- | :--- |
 | **AI & Agents** | Model Context Protocol (MCP), Agent-to-Agent (A2A), Hybrid-RAG, AWS Bedrock, GEO / AEO |
-| **Web & Backend** | Next.js, TypeScript, WordPress, Python, PostgreSQL |
+| **Web & Backend** | Next.js, TypeScript, Python, PostgreSQL |
 | **Infrastructure** | Docker Compose, Hetzner VPS & S3, Caddy, Cloudflare |
 | **Observability** | Grafana, Loki, Alloy, Uptime Kuma, W3C Trace Context |
 | **Security & Privacy** | Credential Isolation, Container Hardening, GDPR (DSGVO) by Design |
