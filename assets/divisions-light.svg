@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 184" width="1280" height="184" role="img" aria-labelledby="title desc">
+  <title id="title">EYEDIA Divisions — Digital, Intelligence, Labs</title>
+  <desc id="desc">Three specialized units: EYEDIA Digital for web platforms and SaaS, EYEDIA Intelligence for agent observability and MCP gateway infrastructure, and EYEDIA Labs for open protocols and R&amp;D.</desc>
+
+  <defs>
+    <linearGradient id="card-bg-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="accent-line-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Digital -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="411" height="183" rx="12" fill="url(#card-bg-l)" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="24" y="0.5" width="120" height="1.5" fill="url(#accent-line-l)"/>
+    <text x="28" y="38" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="0.16em" fill="#1D4ED8">01  /  DIVISION</text>
+    <text x="28" y="72" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em" fill="#0B1221">Digital</text>
+    <text x="28" y="102" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">High-performance web platforms,</text>
+    <text x="28" y="122" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">multi-tenant SaaS, and applied AI.</text>
+    <text x="28" y="156" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.06em" fill="#64748B">NEXT.JS  ·  SAAS  ·  SEO / GEO / AEO</text>
+  </g>
+
+  <!-- Card 2: Intelligence -->
+  <g transform="translate(434, 0)">
+    <rect x="0.5" y="0.5" width="411" height="183" rx="12" fill="url(#card-bg-l)" stroke="#93C5FD" stroke-width="1"/>
+    <rect x="24" y="0.5" width="140" height="1.5" fill="url(#accent-line-l)"/>
+    <text x="28" y="38" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="0.16em" fill="#0284C7">02  /  DIVISION</text>
+    <text x="28" y="72" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em" fill="#0B1221">Intelligence</text>
+    <text x="28" y="102" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Production AI systems, MCP gateway</text>
+    <text x="28" y="122" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">routing, and agent observability.</text>
+    <text x="28" y="156" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.06em" fill="#64748B">MCP GATEWAY  ·  TRACING  ·  GOVERNANCE</text>
+  </g>
+
+  <!-- Card 3: Labs -->
+  <g transform="translate(868, 0)">
+    <rect x="0.5" y="0.5" width="411" height="183" rx="12" fill="url(#card-bg-l)" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="24" y="0.5" width="120" height="1.5" fill="url(#accent-line-l)"/>
+    <text x="28" y="38" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="0.16em" fill="#1D4ED8">03  /  DIVISION</text>
+    <text x="28" y="72" font-family="'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em" fill="#0B1221">Labs</text>
+    <text x="28" y="102" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Open protocol research, discovery</text>
+    <text x="28" y="122" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">standards, and public R&amp;D tooling.</text>
+    <text x="28" y="156" font-family="'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.06em" fill="#64748B">MCP  ·  A2A  ·  WEBMCP  ·  ARD</text>
+  </g>
+</svg>
