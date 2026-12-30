@@ -26,6 +26,18 @@
   <img alt="" src="./assets/divider-dark.svg" width="100%" />
 </picture>
 
+## About Me
+
+I'm **Menasse Gebregzi**, founder of **EYEDIA**, based in Cologne, Germany.
+
+My professional journey began in photography in 1995 and evolved through media design, digital filmmaking, and web development into cloud engineering, AI infrastructure, and agent interoperability.
+
+Today, I focus on building reliable digital systems and exploring how AI agents discover, connect with, and interact with the web. My work brings together creative thinking, software engineering, and technical research — with a particular focus on the **Model Context Protocol (MCP)**, **Agent-to-Agent communication (A2A)**, **AI observability**, and **secure enterprise AI integration**.
+
+Through EYEDIA, I build products and infrastructure for the emerging Agentic Web.
+
+<br />
+
 ## About EYEDIA
 
 **EYEDIA** is an owner-led AI Engineering and Software Studio based in Cologne, Germany. We design and engineer production-grade AI systems, open-protocol infrastructure, and high-performance web platforms built for both human users and autonomous agents.
